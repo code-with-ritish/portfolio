@@ -1,81 +1,62 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ritish Yadav | Portfolio</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>Ritish Kumar Yadav | Web developer</title>
+<script defer src="site.js"></script>
 </head>
-
 <body id="top">
-  <header class="site-header">
-    <nav class="navbar" aria-label="Primary navigation">
-      <a class="brand" href="#top">Ritish Kumar Yadav</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section id="about" class="section about-section">
-      <div class="about-layout">
-        <img class="profile-photo" src="images/profile.jpg.jpeg"
-          alt="Studio portrait of Ritish Yadav smiling in a dark charcoal sweater against a neutral gray background"
-          width="180" height="180">
-        <div class="about-content">
-          <h1>Hi, I'm Ritish Yadav</h1>
-          <p class="tagline">Aspiring web developer building clean, accessible interfaces.</p>
-          <p class="bio">
-            I enjoy turning ideas into simple, readable web experiences with semantic HTML and modern CSS.
-            This portfolio is my weekly practice space where I refine layout, typography, and craft one step at a time.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="section projects-section">
-      <h2>Projects</h2>
-      <div class="projects-row">
-        <article class="project-card">
-          <h3>Personal Portfolio</h3>
-          <p>A responsive single-page portfolio built from scratch using semantic HTML and CSS Flexbox.</p>
-          <a class="project-link" href="#">View Project</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Task Focus Tracker</h3>
-          <p>A minimalist daily task list concept focused on clear hierarchy and distraction-free reading.</p>
-          <a class="project-link" href="#">View Project</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Weather Snapshot</h3>
-          <p>A clean forecast card layout exploring spacing, colour contrast, and readable data display.</p>
-          <a class="project-link" href="#">View Project</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <h2>Contact</h2>
-      <p>Interested in collaborating or sharing feedback? Feel free to reach out.</p>
-      <ul class="contact-links">
-        <li><a href="mailto:yadavritish436@gmail.com">yadavritish436@gmail.com</a></li>
-        <li><a href="https://github.com/code-with-ritish" target="_blank" rel="noopener noreferrer">GitHub
-            (@code-with-ritish)</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Ritish Yadav. Built with semantic HTML and CSS.</p>
-    <a href="#top">Back to top</a>
-  </footer>
-</body>
-
-</html>
+<canvas id="motion" aria-hidden="true"></canvas>
+<header><nav>
+<a class="logo" href="#top">RY<span>.</span></a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="resume.html">Résumé</a>
+<a href="cv.html">CV</a>
+<a href="#contact">Contact</a>
+</nav></header>
+<main>
+<section class="hero">
+<div><small>✳ &nbsp; ASPIRING WEB DEVELOPER</small>
+<h1>Ritish Kumar<br><span>Yadav.</span></h1>
+<p>I build responsive websites with clear typography, accessible navigation and a little motion.</p>
+<a class="button" href="#projects">View projects ↓</a> <a class="button outline" href="#contact">Get in touch ↗</a>
+</div>
+<div class="orbit"><img src="images/profile.jpg.jpeg" alt="Ritish Kumar Yadav"></div>
+</section>
+<section id="about">
+<small>01 / ABOUT</small>
+<h2>How I build</h2>
+<p>I start with the content. What should someone see first? Where should they go next? I use semantic HTML to give the page structure and CSS Grid and Flexbox to adapt it to different screens.</p>
+<p>This portfolio is my weekly practice space. I experiment with spacing, colour contrast and JavaScript interactions, then look for ways to make each page easier to read and navigate.</p>
+</section>
+<section id="projects">
+<small>02 / PROJECTS</small>
+<h2>Selected work</h2>
+<div class="grid"><a class="card" href="https://github.com/code-with-ritish/Aerocipher">
+<small>01 / GITHUB ↗</small>
+<h3>Aerocipher</h3>
+<span>Explore the Aerocipher repository on GitHub.</span>
+</a>
+<a class="card" href="https://github.com/code-with-ritish/NYAY_AI">
+<small>02 / GITHUB ↗</small>
+<h3>NYAY_AI</h3>
+<span>Browse the source for NYAY_AI on GitHub.</span>
+</a>
+<a class="card" href="https://github.com/code-with-ritish/portfolio">
+<small>03 / GITHUB ↗</small>
+<h3>Portfolio</h3>
+<span>My responsive personal site built with HTML, CSS and JavaScript.</span>
+</a></div>
+</section>
+<section id="contact">
+<small>03 / CONTACT</small>
+<h2>Let’s build something.</h2>
+<p>Have a project in mind or feedback on my work? I’d love to hear from you.</p>
+<div class="links"><a href="mailto:yadavritish436@gmail.com">yadavritish436@gmail.com</a> <a href="tel:7084102053">7084102053</a> <a href="https://github.com/code-with-ritish">GitHub ↗</a></div>
+</section>
+</main>
+<footer>© 2026 Ritish Kumar Yadav <a href="#top">Back to top ↑</a></footer>
+</body></html>
